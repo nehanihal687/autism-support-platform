@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live demo · Autism Support Platform</title>
+<meta name="description" content="Clickable prototype of the Autism Support Platform: concern tracker, pre-visit summary, verified directory, booking and follow-up.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='14' cy='16' r='10' fill='%23e07a5f' opacity='.85'/%3E%3Ccircle cx='26' cy='16' r='10' fill='%231f6f6b' opacity='.85'/%3E%3Ccircle cx='20' cy='26' r='10' fill='%23f2b84b' opacity='.85'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="mob-top">
+  <a class="brand" href="index.html">
+    <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="14" cy="16" r="10" fill="#e07a5f" opacity=".85"/><circle cx="26" cy="16" r="10" fill="#1f6f6b" opacity=".85"/><circle cx="20" cy="26" r="10" fill="#f2b84b" opacity=".85"/></svg>
+    <span style="font-size:15px">Autism Support Platform</span>
+  </a>
+  <button id="menuBtn" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div>
+<div class="app-shell">
+  <aside class="side" id="side">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="14" cy="16" r="10" fill="#e07a5f" opacity=".85"/><circle cx="26" cy="16" r="10" fill="#1f6f6b" opacity=".85"/><circle cx="20" cy="26" r="10" fill="#f2b84b" opacity=".85"/></svg>
+      <span style="font-size:15px">Autism Support<br>Platform</span>
+    </a>
+    <div class="role-switch" role="tablist" aria-label="View as">
+      <button data-role="parent">Parent</button>
+      <button data-role="pro">Professional</button>
+    </div>
+    <nav id="navList"></nav>
+    <div class="side-foot">
+      <div class="demo-banner"><b>Demo prototype.</b> Sample data only. Not a diagnostic tool and not a live service.</div>
+      <button class="link" id="resetBtn">↺ Reset demo data</button>
+      <a href="index.html">← Back to venture overview</a>
+    </div>
+  </aside>
+  <main class="main" id="main"></main>
+</div>
+<div id="layer"></div>
+<script src="app.js"></script>
+</body>
+</html>
