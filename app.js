@@ -1,4 +1,4 @@
-/* Autism Support Platform — demo prototype (sample data, stored in this browser only) */
+/* Setu: Autism Support Platform — demo prototype (sample data, stored in this browser only) */
 (() => {
 "use strict";
 
@@ -628,7 +628,7 @@ function render() {
   if (r.page === "summary") bindSummary();
   if (r.page === "inbox") bindInbox(r);
   $("#side").classList.remove("open");
-  document.title = (r.role === "pro" ? "Professional" : "Parent") + " · Autism Support Platform demo";
+  document.title = (r.role === "pro" ? "Professional" : "Parent") + " · Setu demo";
 }
 
 document.addEventListener("click", e => {
